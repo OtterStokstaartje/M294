@@ -1,0 +1,12 @@
+label, input, button{
+    display: block;
+}
+
+button[type="sumbit"]{
+    margin-top: 2rem;
+}
+
+body{
+    align-items: center;
+    justify-content: center;
+}
