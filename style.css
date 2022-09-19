@@ -61,7 +61,7 @@ ul li.checked::before {
     height: 15px;
     width: 7px;
 }
-  
+
 /* Style the close button */
 .close {
     position: absolute;
