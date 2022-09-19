@@ -1,20 +1,19 @@
-function deleteTask(){
-    fetch('http://localhost:3000/task', {
-        method: "DELETE",
-        headers: {
-            'Content-type': 'application/json'
-        }
-    })
-    .then(res => {
-        if (res.ok) { console.log("HTTP request successful") }
-        else { console.log("HTTP request unsuccessful") }
-        return res
-    })
-    .then(res => res.json())
-    .then(data => console.log(data))
-    .catch(error => console.log(error))
+var myNodelist = document.getElementsByTagName("LI");
+var i;
+for (i = 0; i < myNodelist.length; i++) {
+  var span = document.createElement("SPAN");
+  var txt = document.createTextNode("\u00D7");
+  span.className = "close";
+  span.appendChild(txt);
+  myNodelist[i].appendChild(span);
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-    
-})
+// Click on a close button to hide the current list item
+var close = document.getElementsByClassName("close");
+var i;
+for (i = 0; i < close.length; i++) {
+  close[i].onclick = function() {
+    var div = this.parentElement;
+    div.style.display = "none";
+  }
+}
