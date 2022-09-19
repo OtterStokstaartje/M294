@@ -4,7 +4,22 @@ function renderTasks(tasks){
     const titleCell = document.createElement("li");
     titleCell.innerText = task.title;
 
+    let span = document.createElement("SPAN");
+    let txt = document.createTextNode("\u00D7");
+    span.className = "close";
+    span.appendChild(txt);
+    titleCell.appendChild(span);
+
+    for (i = 0; i < close.length; i++) {
+      close[i].onclick = function() {
+        let div = this.parentElement;
+        div.style.display = "none";
+      }
+    }
+
     ul.appendChild(titleCell);
+    
+    
   })
 
   /* const tbody = document.querySelector("#tasks tbody");
