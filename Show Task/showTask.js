@@ -1,46 +1,42 @@
+function renderTasks(tasks){
+  const ul = document.querySelector("#myUL")
+  tasks.forEach((task) => {
+    const titleCell = document.createElement("li");
+    titleCell.innerText = task.title;
 
-  const ul = document.getElementById('myUL');
-  const list = document.createDocumentFragment();
-  const url = 'http://localhost:3000/tasks';
+    ul.appendChild(titleCell);
+  })
 
-  // Show Tasks in backend
-  document.addEventListener("DOMContentLoaded", () => {
-    const myDIV = document.getElementById("myDIV");
-  });
+  /* const tbody = document.querySelector("#tasks tbody");
+  tasks.forEach((task) => {
+    const row = document.createElement('tr');
 
-  function getData() {
-    fetch("http://localhost:3000/tasks")
-    .then((responce) => responce.json())
-    .then((data) => {
-        tasks = data;
-    })
-    .catch((error) => console.error("oops:", error));
-  }
+    const titleCell = document.createElement('td');
+    titleCell.innerText = task.title;
+    const completedCell = document.createElement('td');
+    completedCell.innerText = task.completed ? "true" : "false";
 
-  document.addEventListener("submit", (event) => {
-    event.preventDefault();
-    new FormData(myDIV);
-    
-    fetch(url)
-    .then((response) => {
-      return response.json();
-    })
-    .then((data) => {
-      let myUL = data;
+    row.appendChild(titleCell);
+    row.appendChild(completedCell);
+    tbody.appendChild(row); 
+  }) */
+}
 
-      myUL.map(function(task) {
-        let li = document.createElement('li');
-        let title = document.createElement('span');
+function showTasks() {
+  fetch("http://localhost:3000/tasks", {
+    method: 'GET',
+    headers: {
+      'Content-Type': 'application/json'
+    }
+  }).then((response) => {
+    return response.json();
+  }).then((data) => {
+    renderTasks(data);
+  }).catch(() => {
+    alert("Something went wrong :(");
+  })
+}
 
-        title.innerHTML = `${task.title}`;
-
-        li.appendChild(title);
-        list.appendChild(li);
-      });
-    })
-    .catch(function(error) {
-      console.log(error);
-    });
-
-  ul.appendChild(list);
-  });
+document.addEventListener("DOMContentLoaded", () => {
+  showTasks();
+})
