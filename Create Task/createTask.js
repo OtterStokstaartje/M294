@@ -13,7 +13,8 @@ function newElement() {
    let task = {
       "id": 3,
       "completed": false,
-      "title": inputValue}; 
+      "title": inputValue
+    }; 
 
   fetch('http://localhost:3000/tasks', {
       method: 'POST',
