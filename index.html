@@ -6,16 +6,56 @@
   <script src="./Create Task/createTask.js"></script>
   <script src="./Show Task/showTask.js"></script>
   <script src="./Delete Task/deleteTask.js"></script>
-  <!-- <script src="./Update Task/updateTask.js"></script> -->
+  <script src="./Update Task/updateTask.js"></script>
 </head>
 <body>
 
+<!--   <button id="LoginButton" onclick="document.getElementById('id01').style.display='block'" style="width:auto;">Login</button>
+
+  <div id="id01" class="modal">
+    
+    <form class="modal-content animate" action="/action_page.php" method="post">
+      <div class="container">
+        <label for="uname"><b>Username</b></label>
+        <input type="text" placeholder="Enter Username" name="uname" required>
+  
+        <label for="psw"><b>Password</b></label>
+        <input type="password" placeholder="Enter Password" name="psw" required>
+          
+        <button class="loginButton" type="submit">Login</button>
+        <label>
+          <input type="checkbox" checked="checked" name="remember"> Remember me
+        </label>
+      </div>
+  
+      <div class="container" style="background-color:#f1f1f1">
+        <button class="loginButton" type="button" onclick="document.getElementById('id01').style.display='none'" class="cancelbtn">Cancel</button>
+        <span class="psw">Forgot <a href="#">password?</a></span>
+      </div>
+    </form>
+  </div>
+  
+  <script>
+  // Get the modal
+  var modal = document.getElementById('id01');
+  
+  // When the user clicks anywhere outside of the modal, close it
+  window.onclick = function(event) {
+      if (event.target == modal) {
+          modal.style.display = "none";
+      }
+  }
+  </script>-->
+
+
+<!--Title and input-->
 <div id="myDIV" class="header">
   <h2 style="margin:5px">To Do - List</h2>
   <input type="text" id="myInput" placeholder="Title...">
   <span onclick="newElement()" class="addBtn">Add</span>
 </div>
 
+<!--List-item for tasks-->
 <ul id="myUL">
 
 </ul>

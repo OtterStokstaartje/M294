@@ -1,4 +1,3 @@
-
 function newElement() {
   let li = document.createElement("li");
   let inputValue = document.getElementById("myInput").value;
@@ -33,7 +32,7 @@ function newElement() {
   });
 
   let span = document.createElement("SPAN");
-  let txt = document.createTextNode("\u00D7");
+  let txt = document.createTextNode("\uD83D\uDDD1");
   span.className = "close";
   span.appendChild(txt);
   li.appendChild(span);
