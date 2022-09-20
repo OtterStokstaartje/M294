@@ -9,10 +9,11 @@ function renderTasks(tasks) {
         let compOpen = document.createElement("label")
         if (task.completed) {
             compOpen.innerHTML = "Completed";
+            compOpen.className = "completedText";
         } else {
             compOpen.innerHTML = "Open";
+            compOpen.className = "openText";
         }
-        compOpen.className = "complete-open";
         titleCell.appendChild(compOpen);
     
         /* open Button */

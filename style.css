@@ -63,7 +63,20 @@ ul li.checked::before {
 }
 
 /* Style the complete-open box */
-.complete-open {
+.openText {
+    cursor: pointer;
+    position: absolute;
+    right: 0.25;
+    padding: 0px 0px 0px 20px;
+    list-style-type: none;
+    color: red;
+    background-color: transparent;
+    font-size: 20px;
+    text-align: center;
+    transition: 0.2s;
+}
+
+.completedText {
     cursor: pointer;
     position: absolute;
     right: 0.25;
@@ -73,7 +86,7 @@ ul li.checked::before {
     background-color: transparent;
     font-size: 20px;
     text-align: center;
-    transition: 0.2s;
+    transition: 0.2s;    
 }
 
 /* Style the update button */

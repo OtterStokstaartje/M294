@@ -31,7 +31,6 @@ function editTask() {
         },
         body: JSON.stringify({
             "id": 1,
-            "completed": false,
             "title": inputValue
         })
     })
