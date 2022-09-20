@@ -111,7 +111,7 @@ ul li.checked::before {
 }
 
 .edit:hover{
-    background-color: #FF9B00;
+    background-color: #ff7f00;
     color: white;
 }
 
