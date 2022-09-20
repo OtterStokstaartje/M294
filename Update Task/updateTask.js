@@ -24,6 +24,7 @@ function openTask(id, title) {
 /* edit */
 function editTask(id) {
     let inputValue = document.getElementById("myInput").value;
+    document.getElementById("myInput").value = "";
     fetch('http://localhost:3000/tasks', {
         method: 'PUT',
         headers: {
