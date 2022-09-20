@@ -20,7 +20,7 @@ function renderTasks(tasks) {
         let openBtn = document.createElement("span");
         txt = document.createTextNode("\u2713");
         openBtn.addEventListener("click", () => {
-            openTask(task.id);
+            openTask(task.id, task.title);
         })
         openBtn.className = "open";
         openBtn.appendChild(txt);
@@ -40,7 +40,7 @@ function renderTasks(tasks) {
         let closeBtn = document.createElement("span");
         txt = document.createTextNode("\u00D7");
         closeBtn.addEventListener("click", () => {
-            closeTask(task.id);
+            closeTask(task.id, task.title);
         })
         closeBtn.className = "close";
         closeBtn.appendChild(txt);

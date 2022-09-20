@@ -1,14 +1,14 @@
 /* completed */ 
-function openTask() {
+function openTask(id, title) {
     fetch('http://localhost:3000/tasks', {
         method: 'PUT',
         headers: {
             'content-Type': 'application/json'
         },
         body: JSON.stringify({
-            "id": 1,
+            "id": id,
             "completed": true,
-            "title": "Feed pets"
+            "title": title
         })
     })
     .then((response) => {
@@ -22,7 +22,7 @@ function openTask() {
 }
 
 /* edit */
-function editTask() {
+function editTask(id) {
     let inputValue = document.getElementById("myInput").value;
     fetch('http://localhost:3000/tasks', {
         method: 'PUT',
@@ -30,7 +30,7 @@ function editTask() {
             'content-Type': 'application/json'
         },
         body: JSON.stringify({
-            "id": 1,
+            "id": id,
             "completed": false,
             "title": inputValue
         })
@@ -46,16 +46,16 @@ function editTask() {
 }
 
 /* close */
-function closeTask() {
+function closeTask(id, title) {
     fetch('http://localhost:3000/tasks', {
         method: 'PUT',
         headers: {
             'content-Type': 'application/json'
         },
         body: JSON.stringify({
-            "id": 1,
+            "id": id,
             "completed": false,
-            "title": "Feed pets"
+            "title": title
         })
     })
     .then((response) => {
